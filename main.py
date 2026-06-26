@@ -1,0 +1,12 @@
+name = input()
+age = int(input())
+city = input()
+hobby = input()
+color = input()
+
+print("Моя анкета")
+print("Имя:", name)
+print("Возраст:", age)
+print("Город:", city)
+print("Хобби:", hobby)
+print("Любимый цвет:", color)
