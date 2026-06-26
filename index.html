@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Мой первый сайт</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="card">
+        <h1>Привет, я Айдос</h1>
+
+        <p>Это мой личный сайт. Здесь я рассказываю о себе, о своих хобби и покажу галерею</p>
+
+        <nav>
+            <a href="index.html">Главная</a>
+            <a href="gallery.html">Галерея</a>
+        </nav>
+ 
+        <h2>Обо мне</h2>
+        <p>Мне 20 лет, я учусь создавать сайты на HTML & CSS.</p>
+
+        <h2 id="welcomeText">Добро пожаловать на мой сайт!</h2>
+
+        <button onclick="sayHello()">Поздороваться</button>
+        <button onclick="toggleWelcomeText()">Изменить приветствие</button>
+        <button onclick="toggleBackground()">Поменять фон</button>
+        <button onclick="toggleHobby()">Показать хобби</button>
+
+        <p id="hobbyText" style="display: none">
+            Мое любимое хобби - программирование
+        </p>
+
+    </div>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
